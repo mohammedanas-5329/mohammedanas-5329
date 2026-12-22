@@ -1,8 +1,5 @@
-## Hi there 👋
-
-<!--
-**mohammedanas-5329/mohammedanas-5329** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+<!-- GitHub profile README for mohammedanas08 -->
+<!-- To use: create a public repo named exactly "mohammedanas08" and put this file in it as README.md -->
 
 <h1 align="center">Hi 👋, I'm Mohammed Anas</h1>
 <h3 align="center">Full-Stack Developer · Python & Data Analysis · AI/ML Enthusiast</h3>
@@ -130,4 +127,3 @@
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:36BCF7&height=100&section=footer" alt="footer"/>
 </p>
-
